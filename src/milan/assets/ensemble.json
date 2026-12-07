@@ -1,0 +1,54 @@
+{
+  "ensemble": 5,
+  "members": [
+    {
+      "file": "seed-0.pt",
+      "iteration": 23801999,
+      "seed": 0,
+      "sha256": "cf95386b6ca96ce2f0eab57c7770ca9f1aa7c4f230b460676a587c4248eb2f9d"
+    },
+    {
+      "file": "seed-1.pt",
+      "iteration": 15123999,
+      "seed": 1,
+      "sha256": "363c026ba91ece554d7a24092f4bf4e0f380da6e13cab0c1b21a29241a524897"
+    },
+    {
+      "file": "seed-2.pt",
+      "iteration": 31483999,
+      "seed": 2,
+      "sha256": "404e71e4265cd04eae6dff849330f0899c353eadd0c06dc9f455746e69aa9feb"
+    },
+    {
+      "file": "seed-3.pt",
+      "iteration": 32021999,
+      "seed": 3,
+      "sha256": "48371a5aac3d756f5d74727961d84bdc94bcd52c0363e6b6809f08d58c38040e"
+    },
+    {
+      "file": "seed-4.pt",
+      "iteration": 17537999,
+      "seed": 4,
+      "sha256": "5f18a32d7cea4f60287f2b2e279ba6ba8062d44f4d69fba44688497fae3b290c"
+    },
+    {
+      "file": "seed-5.pt",
+      "iteration": 15861999,
+      "seed": 5,
+      "sha256": "58b3bda1c31c9662739f221e34fe4c2e021e6fa6814b6cfebcc5af6548527395"
+    },
+    {
+      "file": "seed-6.pt",
+      "iteration": 34106999,
+      "seed": 6,
+      "sha256": "294a10343ac1bdbdd8d200eae9661b020e486e52e62c99ff7fe1fe677db94c50"
+    },
+    {
+      "file": "seed-7.pt",
+      "iteration": 10225000,
+      "seed": 7,
+      "sha256": "64ce95d41b434537a53cf77c6ab7382d31a405ae0b4bd2ec790180015b85cafb"
+    }
+  ],
+  "version": "v66_w_c_r"
+}

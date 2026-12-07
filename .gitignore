@@ -1,0 +1,26 @@
+# Local environments and credentials
+.venv/
+.env
+.env.*
+!.env.example
+.aws/
+
+# Python build products and caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+.ipynb_checkpoints/
+
+# Local tools and editor files
+.codex/
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,23 @@
+{
+  "ensemble": "v66_w_c_r/5",
+  "metric_bounds": {
+    "class_auc": [
+      0,
+      1
+    ]
+  },
+  "radii": {
+    "baseline_class_auc": {
+      "0.05": 0.0002924122444744208,
+      "0.1": 0.0014428165870504167,
+      "0.3": 0.007995115451404933,
+      "0.5": 0.018856255099345357,
+      "0.7": 0.03973351593031311,
+      "0.9": 0.09465191796062689,
+      "0.95": 0.14634332583812337
+    }
+  },
+  "regression_preprocessing": "standardized",
+  "source": "SplitConformal_absolute",
+  "source_margin_multiplier": 1.3
+}
