@@ -3,7 +3,7 @@
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue)](LICENSE)
 [![Python: 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](pyproject.toml)
 
-<img src="docs/milan-logo.png" alt="MILAN logo" width="440">
+<img src="docs/milan-banner.png" alt="MILAN logo" width="100%">
 
 **MILAN** is a scikit-learn-style Python library for estimating clean performance on potentially contaminated tabular classification and regression benchmarks. A benchmark is contaminated when some of its examples were used to train the model. MILAN uses predictions and ground-truth outcomes to estimate how likely each example is to be held out, then weights examples by those probabilities to estimate the score on the held-out portion of the benchmark. [NeurIPS 2026 paper](https://openreview.net/pdf?id=NwYunMgkJx)
 
